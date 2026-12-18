@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美特一片_美特一片品牌官网_美特一片生活方式</title>
+<meta name="description" content="美特一片品牌官方网站，专注质感生活方式的原创品牌，分享美特一片系列产品、设计理念、品牌资讯与用户故事，带你了解美特一片的品质与温度。">
+<meta name="keywords" content="美特一片,美特一片品牌,美特一片官网,美特一片产品">
+<meta name="theme-color" content="#2f5d50">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "美特一片",
+  "url": "https://www.meiteyipian.com/",
+  "logo": "https://www.meiteyipian.com/logo.png",
+  "description": "美特一片是一个专注质感生活方式的原创品牌，以日常之美好为出发点，提供兼具设计与实用的生活产品。",
+  "slogan": "一片心意，恰好日常",
+  "foundingDate": "2018",
+  "areaServed": "中国"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美特一片品牌官网",
+  "url": "https://www.meiteyipian.com/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --main:#2f5d50;
+  --main-deep:#1f3f37;
+  --accent:#c9764a;
+  --accent-soft:#f2ded1;
+  --ink:#1f2a28;
+  --ink-soft:#54645f;
+  --line:#dfe7e3;
+  --bg:#f7faf8;
+  --bg-alt:#eef4f1;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,63,55,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul{margin:0}
+ul{padding-left:1.1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+section{padding:clamp(48px,7vw,88px) 0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.06em;color:var(--main-deep);
+  display:flex;align-items:center;gap:9px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--main);color:#fff;border:0;
+  border-radius:10px;padding:9px 14px;font-size:.95rem;cursor:pointer;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--main-deep);border-color:var(--main)}
+@media (max-width:820px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{display:none;width:100%;margin-left:0}
+  nav.main-nav.open{display:block;animation:fade .25s ease}
+  nav.main-nav ul{flex-direction:column;gap:2px;padding:10px 0}
+  nav.main-nav a{display:block;padding:11px 6px;border-bottom:1px solid var(--line)}
+}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#22463d 0%,#2f5d50 55%,#3a7263 100%);
+  color:#f3f8f5;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(201,118,74,.4),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#f6c7a8}
+.hero p.lead{margin-top:18px;font-size:clamp(.98rem,1.5vw,1.08rem);color:#d3e5dd;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:6px 15px;
+  font-size:.86rem;color:#e7f1ec;transition:background .2s,border-color .2s;
+}
+.hero-tags span:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.3);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;
+  background:linear-gradient(transparent,rgba(15,35,29,.78));
+  font-size:.85rem;color:#e2efe8;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,4vw,44px);margin-top:34px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:#f6c7a8;line-height:1.2}
+.hero-stats small{color:#c9ded5;font-size:.82rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* Section headings */
+.sec-head{max-width:46em;margin-bottom:clamp(26px,4vw,44px)}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent);
+  font-weight:700;margin-bottom:10px;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.15rem);color:var(--main-deep);line-height:1.35}
+.sec-head p{margin-top:12px;color:var(--ink-soft);font-size:.98rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.about-grid img{border-radius:var(--radius);aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.about-text p{margin-bottom:14px;color:var(--ink-soft)}
+.about-text p strong{color:var(--main-deep)}
+.about-list{list-style:none;padding:0;display:grid;gap:10px;margin-top:18px}
+.about-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:12px 16px;font-size:.93rem;display:flex;gap:10px;align-items:flex-start;
+  transition:transform .2s,box-shadow .2s;
+}
+.about-list li:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.about-list li span{color:var(--accent);font-weight:700}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* Products / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:8px 18px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:clamp(16px,2.5vw,26px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d8d0}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/11;object-fit:cover;transition:transform .4s ease}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--main-deep)}
+.card-body p{font-size:.91rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.84rem;color:#7b8b85;margin-top:4px}
+.pill{background:var(--accent-soft);color:#8f4a24;border-radius:999px;padding:3px 11px;font-size:.78rem;font-weight:600}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;display:inline-flex;gap:6px;align-items:center;
+}
+.like-btn:hover{border-color:var(--accent);color:#8f4a24}
+.like-btn.liked{background:#fdece1;border-color:var(--accent);color:#8f4a24;font-weight:700}
+.empty-tip{display:none;text-align:center;padding:34px;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Story / timeline */
+.story{background:var(--bg-alt)}
+.timeline{display:grid;gap:18px;position:relative;padding-left:26px;border-left:2px solid #cfe0d8}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:26px;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg-alt);
+}
+.tl-item h3{font-size:1.02rem;color:var(--main-deep);margin-bottom:4px}
+.tl-item time{font-size:.79rem;color:var(--accent);letter-spacing:.08em;font-weight:700}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin-top:8px}
+@media (max-width:600px){.timeline{padding-left:18px}.tl-item::before{left:-26px;width:12px;height:12px}}
+
+/* Journal / search */
+.journal-search{display:flex;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+.journal-search input{
+  flex:1;min-width:200px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.journal-search input:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(47,93,80,.14)}
+.journal-search button{
+  padding:12px 24px;border-radius:12px;border:0;background:var(--main);color:#fff;
+  font-size:.95rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.journal-search button:hover{background:var(--main-deep)}
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;gap:10px;
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article .kicker{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.14em}
+.article h3{font-size:1.05rem;color:var(--main-deep);line-height:1.5}
+.article p{font-size:.9rem;color:var(--ink-soft)}
+.article .foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#84938d;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.save-btn{border:0;background:none;cursor:pointer;font-size:.82rem;color:var(--ink-soft);display:inline-flex;gap:5px;align-items:center;font-family:inherit}
+.save-btn.saved{color:var(--accent);font-weight:700}
+.no-result{display:none;text-align:center;padding:30px;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{background:var(--bg-alt)}
+.faq-list{max-width:820px;margin-inline:auto;display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--main-deep);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q .ic{transition:transform .25s;color:var(--accent);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 18px;font-size:.93rem;color:var(--ink-soft)}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,50px)}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,34px)}
+.contact-card h3{color:var(--main-deep);font-size:1.15rem;margin-bottom:14px}
+.contact-card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:10px}
+.info-line{display:flex;gap:10px;font-size:.94rem;color:var(--ink-soft);margin-bottom:10px}
+.info-line b{color:var(--main-deep);min-width:5.2em;display:inline-block;font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{
+  border:1px solid var(--main);background:var(--main);color:#fff;border-radius:11px;
+  padding:11px 20px;font-size:.92rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.btn:hover{background:var(--main-deep);border-color:var(--main-deep)}
+.btn.ghost{background:#fff;color:var(--main-deep)}
+.btn.ghost:hover{background:var(--bg-alt)}
+@media (max-width:820px){.contact-grid{grid-template-columns:1fr}}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--main-deep);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer.site{background:var(--main-deep);color:#c8dbd3;padding:52px 0 28px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer.site h4{color:#f0f7f3;font-size:.98rem;margin-bottom:14px;letter-spacing:.04em}
+footer.site p{font-size:.88rem;line-height:1.8}
+footer.site ul{list-style:none;padding:0;display:grid;gap:8px}
+footer.site ul a{font-size:.88rem;color:#b6cec5;transition:color .2s}
+footer.site ul a:hover{color:#f6c7a8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#9dbbb1}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--main);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,63,55,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--main-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>美特一片</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#journal">品牌日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">美特一片，<em>把恰好的一片</em>交给日常</h1>
+        <p class="lead">美特一片是一个专注质感生活方式的原创品牌。我们相信，生活里真正动人的部分，往往只是一片：一片恰到好处的布料、一片刚刚好的光线、一片愿意停留的心情。美特一片从这些微小的片段出发，做出耐用、耐看、耐得住时间的日常之物。</p>
+        <div class="hero-tags" aria-label="品牌关键词">
+          <span>美特一片原创设计</span>
+          <span>质感生活方式</span>
+          <span>日常美学</span>
+          <span>可长期使用</span>
+        </div>
+        <div class="hero-stats">
+          <div><b>2018</b><small>美特一片品牌创立</small></div>
+          <div><b>46</b><small>在售与限定单品</small></div>
+          <div><b>12万+</b><small>长期使用家庭</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=70" alt="美特一片品牌生活场景，柔和光线下的日常织物与器物" width="1200" height="900" fetchpriority="high">
+        <figcaption>美特一片 · 生活美学样本，「一片」的日常哲学</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Brand Story</span>
+        <h2 id="about-title">美特一片是谁：从一片布料到一种生活方式</h2>
+        <p>美特一片诞生于一个很朴素的念头——把每天都会用到的东西，认真做好一片。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>美特一片</strong>起步于一次关于「多余」的讨论。我们发现，身边的物品越来越多，真正被长久使用的却越来越少。于是美特一片决定反其道而行：不追求铺满生活的数量，而追求被反复拿起的那一片。</p>
+          <p>从第一块对折手帕开始，美特一片逐步延伸到桌布、抱枕、收纳袋、香氛与居家小物。每一件美特一片产品，都要经过选料、打样、试用的漫长阶段，直到它能在真实家庭里被自然使用、被反复清洗、被安静留下。</p>
+          <p>我们称这种坚持为「一片标准」：一片够用的尺寸，一片耐用的密度，一片刚刚好的颜色。美特一片不求惊艳一瞬，只希望它在你生活里待得久一点，再久一点。</p>
+          <ul class="about-list">
+            <li><span>01</span>美特一片坚持小批量生产，避免过度制造与浪费。</li>
+            <li><span>02</span>美特一片所有面料均可水洗，经得起日常反复使用。</li>
+            <li><span>03</span>美特一片的设计语言克制，让物件融入而非占据空间。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1000&q=70" alt="美特一片品牌工作室内的面料与设计手稿" width="1000" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Collection</span>
+        <h2 id="products-title">美特一片产品系列：为日常挑选的每一片</h2>
+        <p>按使用场景筛选美特一片的产品系列，找到与你生活节奏最贴近的那一片。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="fabric">织物</button>
+        <button class="chip" data-filter="home">居家</button>
+        <button class="chip" data-filter="scent">香氛</button>
+        <button class="chip" data-filter="carry">随行</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="fabric">
+          <figure><img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=70" alt="美特一片双层纱手帕，浅色织物平铺展示" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片双层纱手帕</h3>
+            <p>40 支双层纱，越洗越软。美特一片最经典的一片，适合随身、也适合餐边。</p>
+            <div class="card-meta"><span class="pill">织物</span><button class="like-btn" data-like>♡ <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="fabric">
+          <figure><img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=70" alt="美特一片素色桌布铺在木质餐桌上的日常场景" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片素色亚麻桌布</h3>
+            <p>亚麻与棉混纺，垂坠自然。美特一片为一张餐桌准备的一片底色。</p>
+            <div class="card-meta"><span class="pill">织物</span><button class="like-btn" data-like>♡ <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=70" alt="美特一片抱枕放在沙发一角的温暖居家画面" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片云朵抱枕</h3>
+            <p>高回弹填充，外套可拆洗。美特一片希望沙发上有可以靠得住的一片。</p>
+            <div class="card-meta"><span class="pill">居家</span><button class="like-btn" data-like>♡ <span>214</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scent">
+          <figure><img src="https://images.unsplash.com/photo-1602874801006-e26d8d9e2b1b?auto=format&fit=crop&w=800&q=70" alt="美特一片室内香氛瓶与木质托盘静物" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片林间室内香氛</h3>
+            <p>雪松与青苔的前调，安静不张扬。美特一片为空间留出的一片呼吸感。</p>
+            <div class="card-meta"><span class="pill">香氛</span><button class="like-btn" data-like>♡ <span>173</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="carry">
+          <figure><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="美特一片帆布随行袋挂在墙面上的简洁特写" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片帆布随行袋</h3>
+            <p>加厚帆布，内附小袋。美特一片为通勤与买菜准备的一片轻便。</p>
+            <div class="card-meta"><span class="pill">随行</span><button class="like-btn" data-like>♡ <span>88</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1616627561950-9f746e330187?auto=format&fit=crop&w=800&q=70" alt="美特一片家居收纳篮摆放在明亮房间地面" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片编织收纳篮</h3>
+            <p>手工编织，松紧均匀。美特一片替散落的小物找到一片归处。</p>
+            <div class="card-meta"><span class="pill">居家</span><button class="like-btn" data-like>♡ <span>142</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="carry">
+          <figure><img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=800&q=70" alt="美特一片布艺卡包与钥匙放在桌面上的细节" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片布艺卡包</h3>
+            <p>轻、薄、无多余装饰。美特一片对随身之物的一次减法。</p>
+            <div class="card-meta"><span class="pill">随行</span><button class="like-btn" data-like>♡ <span>67</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scent">
+          <figure><img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=70" alt="美特一片香氛蜡烛点燃后的暖色氛围" width="800" height="550" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>美特一片大豆蜡香氛蜡烛</h3>
+            <p>低温慢燃，余香温和。美特一片为一个夜晚留下的一片暖意。</p>
+            <div class="card-meta"><span class="pill">香氛</span><button class="like-btn" data-like>♡ <span>251</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂时没有符合条件的美特一片产品，试试其他分类。</p>
+    </div>
+  </section>
+
+  <section id="journey" class="story" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Timeline</span>
+        <h2 id="journey-title">美特一片的发展历程：一片一片积累起来</h2>
+        <p>美特一片没有飞跃式的扩张，只有一年一年的、小幅度的、可被检验的前进。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2018">2018</time>
+          <h3>美特一片品牌正式创立</h3>
+          <p>两位创始人在一间不足三十平方米的工作室里，做出美特一片的第一块双层纱手帕，首批只有两百条，一周内被朋友和老顾客取走。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2020">2020</time>
+          <h3>美特一片居家线成型</h3>
+          <p>桌布、抱枕、收纳袋相继推出，美特一片把注意力从随身之物延伸到整个居住空间，确立了「可长期使用」的产品底线。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2022">2022</time>
+          <h3>美特一片林间香氛系列发布</h3>
+          <p>与独立调香师合作，美特一片推出三款室内香氛，用气味补上视觉之外的「一片」体验，当年复购率接近四成。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2024">2024</time>
+          <h3>美特一片建立材料回收计划</h3>
+          <p>旧织物清洗后重新裁切，制作为美特一片联名限定的拼接小物，让使用过的材料得到第二次生命。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026">2026</time>
+          <h3>美特一片第 46 件在售单品上线</h3>
+          <p>美特一片保持在售单品不超过五十件的节奏，把更多时间留给打磨与回访用户，而不是持续上新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Journal</span>
+        <h2 id="journal-title">美特一片品牌日志：关于使用与生活</h2>
+        <p>记录美特一片的产品笔记、使用建议与生活观察，输入关键词可以快速查找。</p>
+      </div>
+      <form class="journal-search" id="journalSearch" role="search" aria-label="日志搜索">
+        <label class="sr-only" for="searchInput">搜索美特一片日志</label>
+        <input type="search" id="searchInput" placeholder="搜索：手帕 / 桌布 / 香氛 / 收纳 / 清洗…">
+        <button type="submit">搜索</button>
+      </form>
+      <div class="journal-grid" id="journalGrid">
+        <article class="article" data-key="手帕 双层纱 清洗 织物">
+          <span class="kicker">使用笔记</span>
+          <h3>美特一片手帕为什么越洗越软</h3>
+          <p>双层纱在反复水洗后纤维自然松散，美特一片建议首次使用前用清水单独漂洗，之后正常手洗即可，不建议长时间浸泡。</p>
+          <div class="foot"><time datetime="2026-11-20">2026-11-20</time><button class="save-btn" data-save>☆ 收藏</button></div>
+        </article>
+        <article class="article" data-key="桌布 亚麻 餐桌 搭配 居家">
+          <span class="kicker">生活观察</span>
+          <h3>一张餐桌需要几片美特一片桌布</h3>
+          <p>我们的答案是一条常用、一条换洗。美特一片桌布耐洗但不必频繁更换，让皱褶和洗后纹理成为餐桌的一部分。</p>
+          <div class="foot"><time datetime="2026-10-08">2026-10-08</time><button class="save-btn" data-save>☆ 收藏</button></div>
+        </article>
+        <article class="article" data-key="香氛 雪松 室内 气味 空间">
+          <span class="kicker">产品解读</span>
+          <h3>林间香氛的三种打开方式</h3>
+          <p>美特一片林间香氛不局限于客厅，书房、玄关与衣柜都能各取一片。浓度不同，空间的情绪也会随之改变。</p>
+          <div class="foot"><time datetime="2026-09-15">2026-09-15</time><button class="save-btn" data-save>☆ 收藏</button></div>
+        </article>
+        <article class="article" data-key="收纳 编织 整理 居家 小物">
+          <span class="kicker">整理分享</span>
+          <h3>用美特一片收纳篮做一次减法</h3>
+          <p>把散落在桌面上的东西集中到一只美特一片编织篮里，不是为了藏起来，而是让每一件物品都有自己的位置。</p>
+          <div class="foot"><time datetime="2026-08-02">2026-08-02</time><button class="save-btn" data-save>☆ 收藏</button></div>
+        </article>
+        <article class="article" data-key="随行 帆布 通勤 环保 使用">
+          <span class="kicker">城市随行</span>
+          <h3>一只美特一片帆布袋能陪你多久</h3>
+          <p>加厚帆布的寿命远超预期，美特一片回访的三年用户里，超过七成的随行袋仍在日常使用中，只是颜色深了一点。</p>
+          <div class="foot"><time datetime="2026-07-11">2026-07-11</time><button class="save-btn" data-save>☆ 收藏</button></div>
+        </article>
+        <article class="article" data-key="材料 回收 拼接 限定 环保">
+          <span class="kicker">品牌行动</span>
+          <h3>回收计划：旧织物的第二次一片</h3>
+          <p>美特一片把回收的旧织物清洗裁切后，拼接成限定小物。每一块的纹路都不同，也因此每一片都不重复。</p>
+          <div class="foot"><time datetime="2026-06-03">2026-06-03</time><button class="save-btn" data-save>☆ 收藏</button></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到相关的美特一片日志，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于美特一片的常见问题</h2>
+        <p>整理了一些用户最常问到的美特一片问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美特一片的产品在哪里可以买到？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>美特一片目前通过品牌官网直营与少量线下合作空间销售。官网会同步在售系列与限定款信息，线下空间则以体验与试用为主，建议出行前先查询开放时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美特一片的织物产品如何清洗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大部分美特一片织物建议使用中性洗涤剂、三十度以下清水手洗或轻柔机洗，避免漂白与暴晒。首次使用前单独漂洗一次，可以减少浮色，也能让手感更柔软。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美特一片为什么在售单品数量不多？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>美特一片坚持小批量、可长期使用的开发节奏，在售单品常年控制在五十件以内。我们更愿意把时间花在一件产品的反复打磨和真实用户的长期回访上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美特一片是否支持旧物回收？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。美特一片从 2024 年起开放旧织物回收，清洗后裁切拼接为限定小物。具体回收方式与可回收范围，可联系官方客服获取当期说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Contact</span>
+        <h2 id="contact-title">与美特一片保持联系</h2>
+        <p>产品咨询、合作洽谈或只是想聊聊使用感受，我们都愿意听。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>美特一片品牌联系方式</h3>
+          <p class="info-line"><b>品牌名称</b>美特一片</p>
+          <p class="info-line"><b>服务时间</b>周一至周五 10:00–18:00</p>
+          <p class="info-line"><b>咨询邮箱</b>hello@meiteyipian.com</p>
+          <p class="info-line"><b>合作联系</b>brand@meiteyipian.com</p>
+          <p class="info-line"><b>线下体验</b>需提前预约，详情请联系客服</p>
+          <div class="actions">
+            <button class="btn" id="copyLink">复制官网链接</button>
+            <button class="btn ghost" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>给美特一片提一个建议</h3>
+          <p>你的使用感受，是美特一片决定下一片做什么的重要依据。写下你希望看到的产品或改进，我们会在每季度的产品复盘中集中阅读。</p>
+          <div class="actions">
+            <button class="btn" id="suggestBtn">打开建议入口</button>
+            <button class="btn ghost" id="topBtn2">回到页面顶部</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>美特一片</h4>
+        <p>美特一片，专注质感生活方式的原创品牌。以「一片」的尺度，做耐用、耐看、耐得住时间的日常之物。</p>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#about">美特一片品牌故事</a></li>
+          <li><a href="#journey">美特一片发展历程</a></li>
+          <li><a href="#journal">美特一片品牌日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品与支持</h4>
+        <ul>
+          <li><a href="#products">美特一片产品系列</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系美特一片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#top">美特一片官网</a></li>
+          <li><a href="#products">美特一片原创设计</a></li>
+          <li><a href="#journal">美特一片使用笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 美特一片 品牌官网 · 保留所有权利</span>
+      <span>美特一片 · 一片心意，恰好日常</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked){ showToast('已为美特一片点赞'); }
+    });
+  });
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show){ visible++; }
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这篇美特一片日志' : '已取消收藏');
+    });
+  });
+
+  var searchForm = document.getElementById('journalSearch');
+  var searchInput = document.getElementById('searchInput');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#journalGrid .article'));
+  var noResult = document.getElementById('noResult');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var hit = 0;
+    articles.forEach(function(a){
+      var text = (a.textContent + ' ' + (a.getAttribute('data-key')||'')).toLowerCase();
+      var show = !q || text.indexOf(q) !== -1;
+      a.style.display = show ? '' : 'none';
+      if(show){ hit++; }
+    });
+    noResult.style.display = hit ? 'none' : 'block';
+    if(q){ showToast(hit ? '找到 ' + hit + ' 篇相关日志' : '暂无匹配的日志'); }
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value.trim()){ doSearch(); } });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('官网链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); showToast('官网链接已复制'); } catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: '美特一片品牌官网', text: '美特一片，一片心意，恰好日常', url: location.href }).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  document.getElementById('suggestBtn').addEventListener('click', function(){
+    showToast('建议入口已准备，欢迎邮件至 hello@meiteyipian.com');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+  document.getElementById('topBtn2').addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+})();
+</script>
+</body>
+</html>
